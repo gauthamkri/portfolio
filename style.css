@@ -1,0 +1,92 @@
+.homebody{
+    text-align: center;
+    background-color: rgb(234, 122, 112);
+    font-size: 20px;
+    font-style:italic 
+
+}
+#homep{
+    height: auto;
+    background-color: rgb(190, 174, 127);
+    padding: 20px;
+    width:80%;
+    margin: 20px auto;
+    font-size: 17px;
+    line-height: 1.6;
+    color: darkgreen;
+    font-size: 20px;
+    color: rgb(120, 10, 78);
+    font-family: cursive;
+    
+}
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #fff;
+}
+.foothome {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    margin-top: 80px;
+}
+
+.aboutbody { margin:0;
+     padding:80px 20px;
+      background:#f8f9fa;
+      background-color:rgb(245, 197, 188);
+       font-family:Arial; 
+       text-align:center 
+    }
+.h1 { color:#ca791d;
+     margin-bottom:60px; 
+     -size:4.5em }
+.aboutp { 
+    margin:0 auto 40px; 
+    max-width:600px;
+     line-height:1.8;
+      font-size:1.1em;
+       color:#462ed1 
+}
+.contactbody {
+     margin:0; 
+    padding:60px 20px; 
+    background:#f8f8f8; 
+    font-family:Arial; 
+    text-align:center 
+}
+.contactp {
+     margin:20px auto;
+      padding:20px;
+       background-color: antiquewhite; 
+       max-width:400px; 
+       border-radius:8px; 
+       box-shadow:0 3px 10px #ddd 
+    }
+.contacth1 { 
+    color:#333; 
+    margin-bottom:40px
+ }
+a
+ { 
+    color:#0066cc; 
+    text-decoration:none 
+}
+a:hover
+ {
+     text-decoration:underline
+     }
+.skillbody{
+    background-color: #ddd;
+}
+.skillh1{
+    color: #34495e;
+}
+.skill1h1{
+    color: #0b5eb1;
+}
+
